@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulário Fã Clube CBJR</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #2b2b2b;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #d6d6d6;
+    }
+
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    input[type="radio"], input[type="checkbox"] {
+      width: auto;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 20px;
+      background-color: #000;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Inscrição - Fã Clube Charlie Brown Jr.</h1>
+
+  <form action="#" method="post">
+
+    <label for="nome">Nome completo:</label>
+    <input type="text" id="nome" name="nome" required>
+
+    <label for="nascimento">Data de nascimento:</label>
+    <input type="date" id="nascimento" name="nascimento" required>
+
+    <label for="cidade">Cidade e Estado:</label>
+    <input type="text" id="cidade" name="cidade" required>
+
+    <label for="email">E-mail para contato:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="whatsapp">Número de WhatsApp (opcional):</label>
+    <input type="tel" id="whatsapp" name="whatsapp" placeholder="(XX) XXXXX-XXXX">
+
+    <label for="instagram">Usuário no Instagram ou outra rede social:</label>
+    <input type="text" id="instagram" name="instagram">
+
+    <label>Você já foi a algum show do CBJR ou de ex-integrantes?</label>
+    <input type="radio" id="sim" name="show" value="Sim">
+    <label for="sim">Sim</label>
+    <input type="radio" id="nao" name="show" value="Não">
+    <label for="nao">Não</label>
+
+    <label for="quais-shows">Se sim, qual(is)?</label>
+    <textarea id="quais-shows" name="quais-shows" rows="2"></textarea>
+
+    <label for="como-conheceu">Como conheceu o Charlie Brown Jr.?</label>
+    <textarea id="como-conheceu" name="como-conheceu" rows="3" required></textarea>
+
+    <label for="musica-favorita">Música favorita da banda:</label>
+    <input type="text" id="musica-favorita" name="musica-favorita" required>
+
+    <label for="motivo">Por que quer fazer parte do fã clube?</label>
+    <textarea id="motivo" name="motivo" rows="3" required></textarea>
+
+    <label>Top 3 álbuns favoritos do CBJR:</label>
+    <input type="text" name="album1" placeholder="1º álbum favorito" required>
+    <input type="text" name="album2" placeholder="2º álbum favorito" required>
+    <input type="text" name="album3" placeholder="3º álbum favorito" required>
+
+    <label>Deseja participar de encontros, grupos ou projetos do fã clube?</label>
+    <select name="participacao" required>
+      <option value="">Selecione uma opção</option>
+      <option value="presencial">Sim, presencialmente</option>
+      <option value="online">Sim, online</option>
+      <option value="ambos">Ambos</option>
+      <option value="nao">Não no momento</option>
+    </select>
+
+    <button type="submit">Enviar inscrição</button>
+  </form>
+
+</body>
+</html>
